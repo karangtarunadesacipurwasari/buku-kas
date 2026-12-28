@@ -1,0 +1,15 @@
+# Keep financial records and local exports out of the public app repository.
+*.xlsx
+*.xls
+*.csv
+.env
+.env.*
+!.env.example
+service-account*.json
+*-service-account*.json
+*-firebase-adminsdk-*.json
+*.pem
+# Local demo bypass; do not publish it with the authenticated app.
+demo.html
+# Local staging area; upload its contents, not this folder.
+/upload/

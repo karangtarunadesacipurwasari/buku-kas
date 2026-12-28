@@ -1,0 +1,31 @@
+{
+  "id": "./",
+  "name": "Buku Kas Karang Taruna Desa Cipurwasari",
+  "short_name": "Buku Kas",
+  "description": "Catat dan pantau kas Karang Taruna Desa Cipurwasari.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#090909",
+  "theme_color": "#d3a52d",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./logo.jpeg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "./logo.jpeg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
