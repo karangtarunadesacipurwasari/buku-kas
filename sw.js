@@ -1,4 +1,4 @@
-const CACHE_NAME = "buku-kas-v8";
+const CACHE_NAME = "buku-kas-v9";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -10,6 +10,8 @@ const APP_SHELL = [
   "./app.js",
   "./manifest.json",
   "./icon.svg",
+  "./icon-192.png",
+  "./icon-512.png",
   "./logo.jpeg",
   "./wallpapper.jpeg"
 ];
